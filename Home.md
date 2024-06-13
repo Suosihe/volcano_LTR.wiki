@@ -2,6 +2,8 @@ Welcome to the volcano_LTR wiki!
 
 Some extra details of are described in this page. It contains \`preparation' and \`more precise categorisation'. If you are confused to the input of volcano, or you want the LTR-RTs be more precise classified, you may get supported here. 
 
+If you would like to refer to the input file for the quantitative part, you can also refer here.
+
 ## Preparation - EDTA-dependent operation
 
 Maybe you have some EDTA results but you are unsure of the files, or you want prepare the input files quickly. You can use the `prepare.sh` script.
