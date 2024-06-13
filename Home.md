@@ -24,6 +24,10 @@ When you have finished `EDTA`, you can use our script to get the result file of 
 
 The `prapare.sh` gives you a folder contains three files: `fasta`, `pass.list`, `len`. They can be used as input files to run `volcano.sh`.
 
+```shell
+volcano.sh -l pass.list -f fasta -n prefix -s len
+```
+
 ## Preparation - LTR_retriever-dependent operation
 
 If you have run the `LTR retriever` manually, the `pass.list` file required for `volcano.sh` can be found in the output directory. 
