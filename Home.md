@@ -43,7 +43,7 @@ tail -n 1 xxx.fasta.fai|cut -f 3 > len
 
 ## More precise categorisation
 
-Import `copia.RT.tree` and `gypsy.RT.tree` in itol[https://itol.embl.de/](https://itol.embl.de/), then import (drag-and-drop) the colour annotation file(`Gypsy_color_for_itol.txt` and `Copia_color_for_itol.txt`), sort and manually export by categories (colour). Specifically, click the clade line, then change whole clade branches colour to match the colour of marker name. Meanwhile, the RT names of different lineage can be copied by 'Copy node ID' button.
+Import `copia.RT.tree` and `gypsy.RT.tree` in iToL [(https://itol.embl.de/)](https://itol.embl.de/), then import (drag-and-drop) the colour annotation file(`Gypsy_color_for_itol.txt` and `Copia_color_for_itol.txt`), sort and manually export by categories (colour). Specifically, click the clade line, then change whole clade branches colour to match the colour of marker name. Meanwhile, the RT names of different lineage can be copied by 'Copy node ID' button.
 
 In `Name to Name.xlsx`, we present a correlation between the marker RT name and the lineages name of the Llorens classification system by specific colours. You can mark them and proceed to the next step of your analysis.
 
