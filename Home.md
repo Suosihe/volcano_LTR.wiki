@@ -43,9 +43,8 @@ tail -n 1 xxx.fasta.fai|cut -f 3 > len
 
 ## More precise categorisation
 
-Import `copia.RT.tree` and `gypsy.RT.tree` in iToL [(https://itol.embl.de/)](https://itol.embl.de/), then import (drag-and-drop) the colour annotation file(`Gypsy_color_for_itol.txt` and `Copia_color_for_itol.txt`), sort and manually export by categories (colour). Specifically, click the clade line, then change whole clade branches colour to match the colour of marker name. Meanwhile, the RT names of different lineage can be copied by 'Copy node ID' button.
-
-In `Name to Name.xlsx`, we present a correlation between the marker RT name and the lineages name of the [Llorens classification system](https://biologydirect.biomedcentral.com/articles/10.1186/1745-6150-4-41) by specific colours. You can mark them and proceed to the next step of your analysis.
+We used a modified depth-first search algorithm to analyze the tree to determine its clade based on the closest markers. The clade names is based on 
+'REXdb'. You can visualize them and proceed to the next step of your analysis.
 
 Our annotations are only for plants of the Mesangiospermae species. If you want to study the LTR classification of Basal Angiosperms or other groups, we recommend collecting and using a wider range of reference sequences. We hereby recommend you to refer to Neumann's article: [Systematic survey of plant LTR-retrotransposons elucidates phylogenetic rela-tionships of their polyprotein domains and provides a reference for element classification](https://mobilednajournal.biomedcentral.com/articles/10.1186/s13100-018-0144-1)
 
