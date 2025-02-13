@@ -16,6 +16,8 @@ Scripts in `volcano/scripts/` provide necessary different calling modules for th
 
 In these scripts: `classify_clade.py` provides the main categorisation service;  `obtain_lib_list.pl` obtains the lib name and members; `fam_coverage.pl` obtains the copies numbers and coverage of each repeat element family; `extract_RT_from_blast.pl` selects the longest ORFs for each LTRs; `assign_domain_based.pl` assigns the domain-based classification to the merged the accession list with the LTR-family; `add_family_info.pl` completes the final table integration output.
 
+`clade_plot.R` provides visualization service.
+
 
 ## Preparation - EDTA-dependent operation
 
