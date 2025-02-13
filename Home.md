@@ -4,6 +4,19 @@ Some extra details of are described in this page. It contains \`preparation' and
 
 If you would like to refer to the input file for the quantitative part, you can also refer here.
 
+## Introduction of files
+
+The `volcano.sh`, `tel.sh` are main program.
+
+`volcano.sh` is used for classification.
+
+`tel.sh` is used for quantification.
+
+Scripts in `volcano/scripts/` provide necessary different calling modules for the main program.
+
+In these scripts: `classify_clade.py` provides the main categorisation service;  `obtain_lib_list.pl` obtains the lib name and members; `fam_coverage.pl` obtains the copies numbers and coverage of each repeat element family; `extract_RT_from_blast.pl` selects the longest ORFs for each LTRs; `assign_domain_based.pl` assigns the domain-based classification to the merged the accession list with the LTR-family; `add_family_info.pl` completes the final table integration output.
+
+
 ## Preparation - EDTA-dependent operation
 
 Maybe you have some EDTA results but you are unsure of the files, or you want prepare the input files quickly. You can use the `prepare.sh` script.
